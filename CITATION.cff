@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the preferred citation below."
+title: "Stroop Squared for Qualtrics"
+type: software
+authors:
+  - family-names: "Rayo"
+    given-names: "W."
+repository-code: "https://github.com/wrayo/stroop-squared-qualtrics"
+url: "https://github.com/wrayo/stroop-squared-qualtrics"
+preferred-citation:
+  type: software
+  title: "Squared tasks of attention control for jsPsych"
+  authors:
+    - family-names: "Liceralde"
+      given-names: "Van Rynald T."
+    - family-names: "Burgoyne"
+      given-names: "Alexander P."
+  year: 2023
+  version: "1.0.0"
+  doi: 10.5281/zenodo.8313315
+  url: "https://doi.org/10.5281/zenodo.8313315"
+references:
+  - type: article
+    title: "Nature and measurement of attention control"
+    authors:
+      - family-names: "Burgoyne"
+        given-names: "Alexander P."
+      - family-names: "Tsukahara"
+        given-names: "Jason S."
+      - family-names: "Mashburn"
+        given-names: "Cody A."
+      - family-names: "Pak"
+        given-names: "Richard"
+      - family-names: "Engle"
+        given-names: "Randall W."
+    year: 2023
+    journal: "Journal of Experimental Psychology: General"
+    doi: 10.1037/xge00014082

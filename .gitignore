@@ -1,0 +1,28 @@
+# This repository is published to GitHub Pages, so everything committed here is
+# public. Keep working files, private QSF exports, and response data out of it.
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*~
+*.swp
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Response data and private survey exports
+*.csv
+*-private.qsf
+data/

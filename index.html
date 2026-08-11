@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stroop Squared for Qualtrics</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg-top: #f3f6fb;
+        --bg-bottom: #e5ebf4;
+        --card-bg: rgba(255, 255, 255, 0.86);
+        --card-border: #ccd7e7;
+        --text: #1c2736;
+        --muted: #4a5a71;
+        --accent: #1d5fa7;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+        color: var(--text);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+
+      main {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 4rem;
+        line-height: 1.65;
+      }
+
+      h1 {
+        margin-top: 0;
+        margin-bottom: 0.35rem;
+      }
+
+      .lede {
+        color: var(--muted);
+        font-size: 1.05rem;
+        margin-top: 0;
+      }
+
+      section {
+        background: var(--card-bg);
+        border: 1px solid var(--card-border);
+        border-radius: 0.9rem;
+        padding: 1.25rem 1.5rem;
+        margin-top: 1.5rem;
+      }
+
+      h2 {
+        margin-top: 0;
+        font-size: 1.15rem;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      ul {
+        padding-left: 1.2rem;
+      }
+
+      li {
+        margin-bottom: 0.35rem;
+      }
+
+      code {
+        background: rgba(29, 95, 167, 0.09);
+        border-radius: 0.25rem;
+        padding: 0.1rem 0.35rem;
+        font-size: 0.92em;
+      }
+
+      .cta {
+        display: inline-block;
+        margin-top: 0.5rem;
+        padding: 0.6rem 1.1rem;
+        border-radius: 0.6rem;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      footer {
+        margin-top: 2rem;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Stroop Squared for Qualtrics</h1>
+      <p class="lede">
+        A single-task build of the Stroop Squared attention control measure,
+        packaged to run inside a Qualtrics survey. Thirty second practice block,
+        sixty second timed block.
+      </p>
+
+      <section>
+        <h2>Try it</h2>
+        <p>
+          The preview runs the task exactly as participants see it, outside
+          Qualtrics, and prints the finish payload when it ends.
+        </p>
+        <a class="cta" href="./preview.html">Open the preview</a>
+      </section>
+
+      <section>
+        <h2>Hosted assets</h2>
+        <p>
+          These are the files a Qualtrics survey loads at runtime. They must stay
+          publicly reachable over HTTPS for respondents to run the task.
+        </p>
+        <ul>
+          <li><code>squared-stroop-demo.js</code>, the task itself</li>
+          <li><code>squared.css</code>, task styling</li>
+          <li><code>lib/jspsych-7.3.1/</code>, jsPsych core plus the three plugins this task uses</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Setting up the survey</h2>
+        <p>
+          Import <code>Stroop_Squared_Demo.qsf</code> to get a working survey with
+          the Embedded Data fields, question, and JavaScript already wired up. To
+          build it by hand instead, paste
+          <code>squared-stroop-demo-question.html</code> into a Text/Graphic
+          question's HTML view and
+          <code>squared-stroop-demo-qualtrics.js</code> into its JavaScript editor.
+          Full instructions are in the
+          <a href="https://github.com/wrayo/stroop-squared-qualtrics#readme">README</a>.
+        </p>
+      </section>
+
+      <footer>
+        <p>
+          The task is from
+          <a href="https://github.com/vrtliceralde/squared_jspsych">squared_jspsych</a>
+          by Van Liceralde, built on Burgoyne et al. (2023). This repository only
+          handles Qualtrics embedding and hosting. Questions about task design,
+          stimuli, or scoring belong with the original authors.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
